@@ -8,6 +8,6 @@ Originally developed to streamline the management of complex data structures in 
 
 This package operates similarly to modern frontend frameworks with reactive state management. For instance, in Vue.js, the ref and reactive functions track value changes, updating the DOM accordingly.
 
-Traced Fabric adopts a comparable approach. By proxying values through the traceFabric() function, it enables tracking of those values. When changes occur, a corresponding mutation is recorded in the trace.
+Traced Fabric adopts a comparable approach. By proxying values through the `traceFabric()` function, it enables tracking of those values. When changes occur, a corresponding mutation is recorded in the trace.
 
-The trace serves as a log of changes for the tracked value. You can then apply this trace to another value with the same initial state using the applyTrace() function, ensuring consistency across different instances.
+The trace serves as a log of changes for the tracked value. You can then apply this trace to another value with the same initial state using the `applyTrace()` function, ensuring consistency across different instances.
