@@ -15,7 +15,7 @@ type JSONValue = JSONPrimitive | JSONStructure;
 
 The definition of the mutation includes:
 
-1. **targetChain** _(Array<TTarget>)_ - the path to the mutated property.
+1. **targetChain** _(array of TTarget)_ - the path to the mutated property.
 ```typescript
 type TTarget = string | number;
 // that is then used as targetChain: TTarget[];
