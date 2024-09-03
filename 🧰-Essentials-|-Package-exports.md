@@ -7,7 +7,10 @@
 
 ### Returns
 
-The proxied value that is tracked.
+Object with those keys:
+* **value** - the **traced** proxy of the given **value**.
+* **trace** - the array of **mutations** that are made to the **value**.
+* **clearTrace** - a function that clears the trace.
 
 ### Example
 
