@@ -11,6 +11,7 @@
   * [🪛 isTracedValue](#-istracedvalue)
   * [🪛 isTraced](#-istraced)
   * [🪛 withoutTracing](#-withouttracing)
+  * [🪛 isTracing](#-istracing)
 
 # 🛠️ Basic functions
 
