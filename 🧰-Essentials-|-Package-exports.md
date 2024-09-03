@@ -210,3 +210,26 @@ const traced = traceFabric({ // --> traced root value AND traced
 console.log(isTracedValue(traced.value)); // false
 console.log(isTracedValue(traced.value.innerArray)); // true
 ```
+
+## 🪛 `isTraced(...)`
+
+Check if the given value is a `tracedValue` or a `tracedFabric`.
+
+### Arguments
+
+* **value** - value that needs to be checked
+
+### Returns
+
+`Boolean`
+
+### Example
+
+```typescript
+const traced = traceFabric({ // --> traced root value AND traced
+  innerArray: [1, 2, 3], // --> traced value AND traced
+});
+
+console.log(isTraced(traced.value)); // true
+console.log(isTraced(traced.value.innerArray)); // true
+```
