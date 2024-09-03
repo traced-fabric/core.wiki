@@ -2,8 +2,8 @@
 
 ### Arguments
 
-* **value** - object or array that will be deeply tracked. Value is JSON.stringify safe. The type of the value should be the same as JSONStructure. Because  
-* **onMutation** _optional_ - A function that is triggered when the tracked value is mutated. The function receives the **mutation** as an argument and should return the mutation to be saved to the **trace**. If no modification is needed, return the original mutation; otherwise, return the modified mutation for storage.
+* **value** - object or array that will be deeply tracked. Value is JSON.stringify safe. The type of the value should be the same as JSONStructure.
+* **onMutation** _optional_ - a function that is triggered when the tracked value is mutated. The function receives the **mutation** as an argument and should return the mutation to be saved to the **trace**. If no modification is needed, return the original mutation; otherwise, return the modified mutation for storage.
 
 ### Returns
 
@@ -72,4 +72,35 @@ console.log(fabric.trace);
 //   type: 'set',
 //   timestamp: 1725368703428,
 // }]
+```
+
+## 🔧 `applyTrace(...)`
+
+### Arguments
+
+* **value** - the object to which the mutations will be directly applied (will not return the new value, but modify the given one). The value should have the same state as the value before mutations.
+* **trace** - the trace (array of mutations) to apply to the given **value**.
+
+### Example
+
+```typescript
+const fabric = traceFabric({
+  season: 'winter',
+  besetDays: [12, 15, 17],
+});
+const target = {
+  season: 'winter',
+  besetDays: [12, 15, 17],
+};
+
+target.season = 'summer';
+target.besetDays.push(20);
+
+applyTrace(target, fabric.trace);
+
+console.log(target);
+// {
+//   season: "summer",
+//   besetDays: [ 12, 15, 17, 20 ],
+// }
 ```
