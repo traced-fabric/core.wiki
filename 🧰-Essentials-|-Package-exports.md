@@ -143,7 +143,7 @@ Check if the value is a typeof `object` and not `null`.
 
 ### Arguments
 
-* **value** - value that needs to be changed
+* **value** - value that needs to be checked
 
 ### Returns
 
