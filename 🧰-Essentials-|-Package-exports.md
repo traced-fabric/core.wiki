@@ -105,3 +105,27 @@ console.log(target);
 //   besetDays: [ 12, 15, 17, 20 ],
 // }
 ```
+
+## 🔧 `deepClone(...)`
+
+Deep clone an object or array.
+Primarily used to clone traceFabric values without inheriting proxy metadata, and potentially breaking **tracedFabric**.
+
+### Arguments
+
+* **value** - The value to clone
+
+### Returns
+
+The cloned value
+
+### Example
+
+```typescript
+const fabric = traceFabric({ season: 'winter', bestDays: [2, 7, 16] });
+const clone = deepClone(fabric.value);
+
+console.log(clone); // { season: 'winter', bestDays: [2, 7, 16] }
+console.log(clone === fabric.value); // false
+console.log(clone.bestDays === fabric.value.bestDays); // false
+```
