@@ -1,3 +1,5 @@
+# 🛠️ Basic functions
+
 ## 🔧 `traceFabric(...)`
 
 ### Arguments
@@ -131,4 +133,32 @@ const clone = deepClone(fabric.value);
 console.log(clone); // { season: 'winter', bestDays: [2, 7, 16] }
 console.log(clone === fabric.value); // false
 console.log(clone.bestDays === fabric.value.bestDays); // false
+```
+
+# 🛠️ Utility functions
+
+## 🪛 `isStructure(...)`
+
+Check if the value is a typeof `object` and not `null`.
+
+### Arguments
+
+* **value** - value that needs to be changed
+
+### Returns
+
+`Boolean`
+
+### Example
+
+```typescript
+console.log(isStructure({ hello: 'world' })); // true
+console.log(isStructure(['hello', 'world'])); // true
+
+console.log(isStructure(1)); // false
+console.log(isStructure(true)); // false
+console.log(isStructure('hello')); // false
+console.log(isStructure(null)); // false
+console.log(isStructure(undefined)); // false
+console.log(isStructure(true)); // false
 ```
