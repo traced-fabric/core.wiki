@@ -38,6 +38,7 @@ console.log(fabric.trace);
 // }]
 ```
 
+With the custom `onMutation` function, that adds a timestamp to the mutation.
 ```typescript
 const bestDays = traceFabric([2, 7, 16]);
 const fabric = traceFabric({
