@@ -162,3 +162,30 @@ console.log(isStructure(null)); // false
 console.log(isStructure(undefined)); // false
 console.log(isStructure(true)); // false
 ```
+
+## 🪛 `isTracedRootValue(...)`
+
+Check if the given value is a `traced value` of a `traceFabric` function.
+Will return true if the value is traced, but not at the root level.
+To check if the value is `traced root value`, use `isTracedRootValue` function.
+To check if the value is traced at any level, use `isTraced` function.
+
+### Arguments
+
+* **value** - value that needs to be checked
+
+### Returns
+
+`Boolean`
+
+### Example
+
+```typescript
+const traced = traceFabric({ // --> traced root value AND traced
+  innerArray: [1, 2, 3], // --> traced value AND traced
+});
+
+console.log(isTracedValue(traced.value)); // false
+console.log(isTracedValue(traced.value.innerArray)); // true
+
+```
