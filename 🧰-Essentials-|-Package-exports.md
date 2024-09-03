@@ -10,6 +10,7 @@
   * [🪛 isTracedRootValue](#-istracedrootvalue)
   * [🪛 isTracedValue](#-istracedvalue)
   * [🪛 isTraced](#-istraced)
+  * [🪛 withoutTracing](#-withouttracing)
 
 # 🛠️ Basic functions
 
