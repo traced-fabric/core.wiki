@@ -11,3 +11,7 @@ This package operates similarly to modern frontend frameworks with reactive stat
 Traced Fabric adopts a comparable approach. By proxying values through the `traceFabric()` function, it enables tracking of those values. When changes occur, a corresponding mutation is recorded in the trace.
 
 The trace serves as a log of changes for the tracked value. You can then apply this trace to another value with the same initial state using the `applyTrace()` function, ensuring consistency across different instances.
+
+## ➡️ Next to discover
+
+[📜 Naming](https://github.com/traced-fabric/core/wiki/%F0%9F%93%9C-Naming) - to know how things are named, not get confused.
