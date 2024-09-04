@@ -7,7 +7,7 @@
 
 * [🛠️ Utility functions](#-utility-functions)
   * [🪛 isStructure](#-isstructure)
-  * [🪛 isTracedRootValue](#-istracedrootvalue)
+  * [🪛 isTracedFabric](#-istracedfabric)
   * [🪛 isTracedValue](#-istracedvalue)
   * [🪛 isTraced](#-istraced)
   * [🪛 withoutTracing](#-withouttracing)
@@ -154,7 +154,7 @@ console.log(clone.bestDays === fabric.value.bestDays); // false
 
 ## 🪛 `isStructure(...)`
 
-Check if the value is a typeof `object` and not `null`.
+Checks if the value is a typeof `object` and not `null`.
 
 ### Arguments
 
