@@ -180,8 +180,9 @@ console.log(isStructure(true)); // false
 
 ## 🪛 `isTracedRootValue(...)`
 
-Check if the given value is a `tracedValue` of a `traceFabric` function.
-Will return true if the value is `traced`, but not at the root level.
+Checks if the given value is a `tracedFabric`.
+
+To check the definition of `tracedFabric`, see [Wiki - 📜 Naming](https://github.com/traced-fabric/core/wiki/%F0%9F%93%9C-Naming)
 
 ### Arguments
 
@@ -204,8 +205,9 @@ console.log(isTracedValue(traced.value.innerArray)); // true
 
 ## 🪛 `isTracedValue(...)`
 
-Check if the given value is a `tracedValue` of a `traceFabric` function.
-Will return true if the value is **traced**, but not at the root level.
+Checks if the given value is a `tracedValue`.
+
+To check the definition of `tracedValue`, see [Wiki - 📜 Naming](https://github.com/traced-fabric/core/wiki/%F0%9F%93%9C-Naming)
 
 ### Arguments
 
@@ -228,7 +230,9 @@ console.log(isTracedValue(traced.value.innerArray)); // true
 
 ## 🪛 `isTraced(...)`
 
-Check if the given value is a `tracedValue` or a `tracedFabric`.
+Checks if the given value is a `traced`.
+
+To check the definition of `traced`, see [Wiki - 📜 Naming](https://github.com/traced-fabric/core/wiki/%F0%9F%93%9C-Naming)
 
 ### Arguments
 
