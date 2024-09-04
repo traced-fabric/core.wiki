@@ -12,6 +12,10 @@ Traced Fabric adopts a comparable approach. By proxying values through the `trac
 
 The trace serves as a log of changes for the tracked value. You can then apply this trace to another value with the same initial state using the `applyTrace()` function, ensuring consistency across different instances.
 
+## 🌌 Examples
+
+[🚀 Example | WebSockets (bun)](https://github.com/traced-fabric/core/wiki/%F0%9F%9A%80-Example-%7C-WebSockets-(bun))
+
 ## ➡️ Next to discover
 
 [📜 Naming](https://github.com/traced-fabric/core/wiki/%F0%9F%93%9C-Naming) - to know how things are named, not get confused.
