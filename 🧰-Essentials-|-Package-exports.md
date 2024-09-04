@@ -13,6 +13,9 @@
   * [🪛 withoutTracing](#-withouttracing)
   * [🪛 isTracing](#-istracing)
 
+* [🛠️ Miscellaneous](#-miscellaneous)
+  * [🪛 removeTraceSubscription](#-removetracesubscription)
+
 # 🛠️ Basic functions
 
 ## 🔧 `traceFabric(...)`
