@@ -1,3 +1,8 @@
+```bash
+# 📦 Installation
+npm install @traced-fabric/core
+```
+
 ## 🔮 wTF (What is the Trace Fabric) ?
 
 Traced Fabric Core is a JavaScript library designed to track value changes across different environments where direct memory access is not possible, such as WebSockets, Workers, iframes, and Chrome extensions.
