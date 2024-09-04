@@ -255,7 +255,7 @@ console.log(isTraced(traced.value.innerArray)); // true
 
 ## 🪛 `withoutTracing(...)`
 
-Ignores all `mutations` recording to `trace` in the given function.
+Ignores recording of all `mutations` to `trace` in the given function.
 The function should not be async, as it turns off the tracing globally.
 
 > [!WARNING]
@@ -263,11 +263,11 @@ The function should not be async, as it turns off the tracing globally.
 
 ### Arguments
 
-* **callback** -  function in which tracing is disabled
+* **callback** - function in which `tracing` is disabled
 
 ### Returns
 
-Result of the `callback`
+Same as the return value of the given function
 
 ### Example
 
