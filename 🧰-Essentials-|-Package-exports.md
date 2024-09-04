@@ -195,12 +195,12 @@ To check the definition of `tracedFabric`, see [Wiki - 📜 Naming](https://gith
 ### Example
 
 ```typescript
-const traced = traceFabric({ // --> traced root value AND traced
-  innerArray: [1, 2, 3], // --> traced value AND traced
+const traced = traceFabric({ // --> tracedFabric AND traced
+  innerArray: [1, 2, 3], // --> tracedValue AND traced
 });
 
-console.log(isTracedValue(traced.value)); // false
-console.log(isTracedValue(traced.value.innerArray)); // true
+console.log(isTracedFabric(traced.value)); // true
+console.log(isTracedFabric(traced.value.innerArray)); // false
 ```
 
 ## 🪛 `isTracedValue(...)`
@@ -220,8 +220,8 @@ To check the definition of `tracedValue`, see [Wiki - 📜 Naming](https://githu
 ### Example
 
 ```typescript
-const traced = traceFabric({ // --> traced root value AND traced
-  innerArray: [1, 2, 3], // --> traced value AND traced
+const traced = traceFabric({ // --> tracedFabric AND traced
+  innerArray: [1, 2, 3], // --> tracedValue AND traced
 });
 
 console.log(isTracedValue(traced.value)); // false
@@ -245,8 +245,8 @@ To check the definition of `traced`, see [Wiki - 📜 Naming](https://github.com
 ### Example
 
 ```typescript
-const traced = traceFabric({ // --> traced root value AND traced
-  innerArray: [1, 2, 3], // --> traced value AND traced
+const traced = traceFabric({ // --> tracedFabric AND traced
+  innerArray: [1, 2, 3], // --> tracedValue AND traced
 });
 
 console.log(isTraced(traced.value)); // true
