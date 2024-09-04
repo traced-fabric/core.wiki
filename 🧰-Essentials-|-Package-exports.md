@@ -1,11 +1,11 @@
 # 📜 Table of contents
 
-* [🛠️ Basic functions](#-basic-functions)
+* [🛠️ Basic functions](#%EF%B8%8F-basic-functions)
   * [🔧 traceFabric](#-tracefabric)
   * [🔧 applyTrace](#-applytrace)
   * [🔧 deepClone](#-deepclone)
 
-* [🛠️ Utility functions](#-utility-functions)
+* [🛠️ Utility functions](#%EF%B8%8F-utility-functions)
   * [🪛 isStructure](#-isstructure)
   * [🪛 isTracedFabric](#-istracedfabric)
   * [🪛 isTracedValue](#-istracedvalue)
@@ -13,7 +13,7 @@
   * [🪛 withoutTracing](#-withouttracing)
   * [🪛 isTracing](#-istracing)
 
-* [🛠️ Miscellaneous](#-miscellaneous)
+* [🛠️ Miscellaneous](#%EF%B8%8F-miscellaneous)
   * [🪛 removeTraceSubscription](#-removetracesubscription)
 
 # 🛠️ Basic functions
