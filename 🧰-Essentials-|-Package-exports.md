@@ -101,10 +101,15 @@ console.log(fabric.trace);
 
 ## 🔧 `applyTrace(...)`
 
+Applies `tracedFabric` `mutations` to the given value. The value should have the same state as the `traceFabric` value before allied mutations.
+
+> [!WARNING]
+> This function mutates the value directly.
+
 ### Arguments
 
-* **value** - the object to which the mutations will be directly applied (will not return the new value, but modify the given one). The value should have the same state as the value before mutations.
-* **trace** - the trace (array of mutations) to apply to the given **value**.
+* **value** - the object to which the **trace** will be directly applied.
+* **trace** - the `trace` (array of `mutations`) to apply to the given **value**.
 
 ### Example
 
