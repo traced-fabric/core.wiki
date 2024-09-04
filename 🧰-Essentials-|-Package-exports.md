@@ -17,16 +17,20 @@
 
 ## 🔧 `traceFabric(...)`
 
+Track the mutation of a given JSON-like object or array. Other `tracedFabric` can be nested inside.
+
+The `trace` (array of `mutations`), that is produced by the `tracedFabric` on values mutation, can be used to apply them to other objects or arrays, using the `applyTrace(...)` function.
+
 ### Arguments
 
-* **value** - object or array that will be deeply tracked. Value is JSON.stringify safe. The type of the value should be the same as JSONStructure.
-* **onMutation** _optional_ - a function that is triggered when the tracked value is mutated. The function receives the **mutation** as an argument and should return the mutation to be saved to the **trace**. If no modification is needed, return the original mutation; otherwise, return the modified mutation for storage.
+* **value** - an object or array that will be deeply tracked. Value is JSON.stringify safe. The type of the value should be the same as JSONStructure.
+* **onMutation** _optional_ - a function that is triggered when the `traced` value is mutated. The function receives the `mutation` as an argument and should return the `mutation` to be saved to the `trace`. If no modification is needed, return the original mutation; otherwise, return the modified mutation for storage.
 
 ### Returns
 
-Object with those keys:
-* **value** - the **traced** proxy of the given **value**.
-* **trace** - the array of **mutations** that are made to the **value**.
+Object with the following properties:
+* **value** - the `traced` proxy of the given **value**.
+* **trace** - the array of `mutations` that are made to the **value**.
 * **clearTrace** - a function that clears the trace.
 
 ### Example
