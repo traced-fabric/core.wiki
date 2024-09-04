@@ -319,3 +319,33 @@ withoutTracing(() => {
   console.log(isTracing()); // false
 });
 ```
+
+# Misc
+
+## `removeTraceSubscription(...)`
+
+Will unsubscribe the `receiver` from the `sender`. So after mutating the `sender`, the `receiver` will not receive any updates.
+
+Needs to be used to speed up garbage collection.
+
+### Arguments
+
+* **changesSender** - the `sender` of the updates (value that is a part of the receiver).
+* **changesReceiver** - `receiver` of the updates.
+
+Same as the return value of the given function
+
+### Example
+```typescript
+const globalMessages = traceFabric(['Welcome!']);
+
+function userLifecycle(): void {
+  const user = traceFabric({
+    globalMessages: globalMessages.value,
+  });
+
+  // The `globalMessages` subscribes to the `user` value to send updates.
+  // To speed up the gc, remove the subscription, at the end of the `user` lifecycle.
+  removeTraceSubscription(globalMessages.value, user.value);
+}
+```
