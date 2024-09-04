@@ -320,9 +320,9 @@ withoutTracing(() => {
 });
 ```
 
-# Misc
+# 🛠️ Miscellaneous
 
-## `removeTraceSubscription(...)`
+## 🪛 `removeTraceSubscription(...)`
 
 Will unsubscribe the `receiver` from the `sender`. So after mutating the `sender`, the `receiver` will not receive any updates.
 
