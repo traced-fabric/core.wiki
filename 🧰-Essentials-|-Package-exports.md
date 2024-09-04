@@ -138,7 +138,11 @@ console.log(target);
 ## 🔧 `deepClone(...)`
 
 Deep clone an object or array.
-Primarily used to clone traceFabric values without inheriting proxy metadata, and potentially breaking **tracedFabric**.
+
+Primarily used to clone `tracedFabric` and `tracedValues` without inheriting proxy traps, and potentially breaking tracedFabric.
+
+> [!NOTE]
+> `deepClone(...)` will not copy symbols
 
 ### Arguments
 
