@@ -178,7 +178,7 @@ console.log(isStructure(undefined)); // false
 console.log(isStructure(true)); // false
 ```
 
-## 🪛 `isTracedRootValue(...)`
+## 🪛 `isTracedFabric(...)`
 
 Checks if the given value is a `tracedFabric`.
 
